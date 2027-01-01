@@ -1,0 +1,17 @@
+# CartWise
+> Online shopping and e-commerce business guide.
+
+## Pages
+- [Online Shopping & E-commerce Business Guide](https://www.example.com/): Shop sample products and learn how to start, run and grow an online store.
+- [Shop Sample Products Online](https://www.example.com/shop.html): Search and filter sample products, then add them to a working demo cart.
+- [Canvas Tote Bag: Product Page Example](https://www.example.com/product.html): A sample product page showing price, details, delivery and returns clearly.
+- [How to Start an E-commerce Business](https://www.example.com/start-business.html): Step-by-step plan to start an online store: product, registration, platform, payments and launch.
+- [E-commerce Business Models Explained](https://www.example.com/business-models.html): B2C, B2B, C2C, D2C, dropshipping and subscriptions in plain language.
+- [Best Way to Choose an E-commerce Platform](https://www.example.com/platforms.html): Compare marketplaces, hosted builders and open-source stores before you pick one.
+- [Online Payment Methods for Stores](https://www.example.com/payments.html): How UPI, cards, net banking and cash on delivery work, and how to stay safe.
+- [E-commerce Shipping and Returns](https://www.example.com/shipping.html): Packing, courier choice, tracking and a fair return policy.
+- [E-commerce Marketing Strategies](https://www.example.com/marketing.html): Bring buyers with search, social media, email and ads, and measure what works.
+- [E-commerce SEO and AIO Guide](https://www.example.com/seo.html): Make store pages clear for search engines and AI answer tools.
+- [About CartWise](https://www.example.com/about.html): What CartWise is and who it helps.
+- [Online Shopping and E-commerce FAQ](https://www.example.com/faq.html): Quick answers on safe shopping, returns, payments and starting a store.
+- [Contact CartWise](https://www.example.com/contact.html): Send a question about shopping or selling online.
